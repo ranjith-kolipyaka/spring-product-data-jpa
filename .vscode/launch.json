@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "pwa-node",
+      "request": "launch",
+      "name": "Launch MCP Server",
+      "program": "${workspaceFolder}/.mcp-server/index.js",
+      "cwd": "${workspaceFolder}/.mcp-server",
+      "console": "integratedTerminal",
+      "env": { "PORT": "4000" }
+    }
+  ]
+}
