@@ -2,13 +2,22 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "type": "java",
+      "name": "SpringProductDataJpaApplication",
+      "request": "launch",
+      "mainClass": "com.learning.spring.jpa.springproductdatajpa.SpringProductDataJpaApplication",
+      "projectName": "spring-product-data-jpa"
+    },
+    {
       "type": "pwa-node",
       "request": "launch",
       "name": "Launch MCP Server",
       "program": "${workspaceFolder}/.mcp-server/index.js",
       "cwd": "${workspaceFolder}/.mcp-server",
       "console": "integratedTerminal",
-      "env": { "PORT": "4000" }
+      "env": {
+        "PORT": "4000"
+      }
     }
   ]
 }
